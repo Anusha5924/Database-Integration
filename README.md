@@ -36,3 +36,5 @@ http://localhost:5000
 - GET /students/:id
 - PUT /students/:id
 - DELETE /students/:id
+##project overview
+  ![Screenshot](images/Screenshot%202026-07-12%20191159.png)
