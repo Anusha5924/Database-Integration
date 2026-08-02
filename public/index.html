@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Management System</h1>
+      <p class="subtitle">Add, view, update, and delete students from one page.</p>
+
+      <form id="student-form" class="card">
+        <input type="hidden" id="student-id" />
+        <div class="grid">
+          <label>
+            Name
+            <input type="text" id="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" required />
+          </label>
+          <label>
+            Age
+            <input type="number" id="age" required min="1" />
+          </label>
+          <label>
+            Course
+            <input type="text" id="course" required />
+          </label>
+        </div>
+        <div class="actions">
+          <button type="submit" id="submit-btn">Add Student</button>
+          <button type="button" id="cancel-btn" class="secondary">Cancel</button>
+        </div>
+        <p id="message" class="message"></p>
+      </form>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>Student List</h2>
+          <button id="refresh-btn" class="secondary">Refresh</button>
+        </div>
+        <div id="student-list" class="student-list"></div>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
